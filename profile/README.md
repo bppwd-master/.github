@@ -12,7 +12,7 @@ An organization to store all shop related materials for BPPWD, such as: shared c
 * [Java Examples](https://github.com/bppwd-master/java-examples)
 * [JavaScript Examples](https://github.com/bppwd-master/javascript-examples)
 * [Python Examples](https://github.com/bppwd-master/python-examples)
-* [Ruby / Ruby on Rails Examples](https://github.com/bppwd-master/ruby-examples)
+* [Ruby & Rails Examples](https://github.com/bppwd-master/ruby-examples)
 
 
 
